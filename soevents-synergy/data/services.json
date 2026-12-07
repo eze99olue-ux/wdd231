@@ -1,0 +1,123 @@
+
+[
+    {
+        "id": 1,
+        "name": "Corporate Event Planning",
+        "category": "Event Planning",
+        "description": "Professional planning and coordination for corporate meetings, conferences and business events.",
+        "details": "We assist with programme planning, venue coordination, schedules, guest arrangements and event-day organisation.",
+        "icon": "📋"
+    },
+    {
+        "id": 2,
+        "name": "Wedding Planning",
+        "category": "Event Planning",
+        "description": "Thoughtful planning and coordination for weddings and wedding celebrations.",
+        "details": "We help coordinate the venue, programme, vendors, guest arrangements and other important details.",
+        "icon": "💍"
+    },
+    {
+        "id": 3,
+        "name": "Birthday Celebrations",
+        "category": "Event Planning",
+        "description": "Planning support for birthday parties and milestone celebrations.",
+        "details": "We help bring your celebration together with organised planning and attention to detail.",
+        "icon": "🎂"
+    },
+    {
+        "id": 4,
+        "name": "Conference Coordination",
+        "category": "Event Planning",
+        "description": "Organisation and coordination support for conferences, seminars and workshops.",
+        "details": "Our support includes venue preparation, programme coordination, guest reception and event logistics.",
+        "icon": "🎤"
+    },
+    {
+        "id": 5,
+        "name": "Small Chops",
+        "category": "Catering",
+        "description": "Tasty small chops suitable for meetings, receptions and celebrations.",
+        "details": "Small chops can be arranged for different event sizes and service requirements.",
+        "icon": "🥟"
+    },
+    {
+        "id": 6,
+        "name": "Local Dishes",
+        "category": "Catering",
+        "description": "A selection of Nigerian dishes prepared for events and gatherings.",
+        "details": "We provide meal options suitable for different occasions and guest preferences.",
+        "icon": "🍲"
+    },
+    {
+        "id": 7,
+        "name": "Continental Dishes",
+        "category": "Catering",
+        "description": "Continental food options for formal and informal occasions.",
+        "details": "Menu arrangements can be discussed based on the event, guest numbers and preferences.",
+        "icon": "🍽️"
+    },
+    {
+        "id": 8,
+        "name": "Pastries and Snacks",
+        "category": "Catering",
+        "description": "Pastries, doughnuts, sandwiches and other snacks for events.",
+        "details": "A range of snack options can be arranged for meetings, conferences and celebrations.",
+        "icon": "🥐"
+    },
+    {
+        "id": 9,
+        "name": "Drinks and Refreshments",
+        "category": "Catering",
+        "description": "Refreshments and drinks for meetings, parties and corporate functions.",
+        "details": "We can arrange suitable refreshments based on the event requirements.",
+        "icon": "🥤"
+    },
+    {
+        "id": 10,
+        "name": "Venue Decoration",
+        "category": "Decoration",
+        "description": "Creative decoration to give event venues a welcoming and attractive appearance.",
+        "details": "Decoration arrangements can include tables, centrepieces, backdrops and coordinated colours.",
+        "icon": "🌸"
+    },
+    {
+        "id": 11,
+        "name": "Wedding Decoration",
+        "category": "Decoration",
+        "description": "Elegant decoration for wedding ceremonies and receptions.",
+        "details": "We help create a beautiful setting that reflects the couple's preferred style and theme.",
+        "icon": "💐"
+    },
+    {
+        "id": 12,
+        "name": "Corporate Decoration",
+        "category": "Decoration",
+        "description": "Professional venue styling for meetings, conferences and corporate functions.",
+        "details": "We coordinate decoration details to suit the nature and presentation of the event.",
+        "icon": "🏢"
+    },
+    {
+        "id": 13,
+        "name": "Guest Reception",
+        "category": "Hospitality",
+        "description": "Guest welcome and reception assistance for organised events.",
+        "details": "Our hospitality support helps guests feel welcomed and properly guided at the venue.",
+        "icon": "🤝"
+    },
+    {
+        "id": 14,
+        "name": "Event Ushering",
+        "category": "Hospitality",
+        "description": "Ushering and guest assistance for conferences, weddings and special occasions.",
+        "details": "Ushers help with guest direction, seating arrangements and general event support.",
+        "icon": "🙋"
+    },
+    {
+        "id": 15,
+        "name": "Event Support Services",
+        "category": "Hospitality",
+        "description": "Additional support to help events run smoothly.",
+        "details": "Support can include coordination assistance, guest guidance and other agreed event tasks.",
+        "icon": "⭐"
+    }
+]
